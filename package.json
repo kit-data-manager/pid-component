@@ -48,7 +48,7 @@
     "@angular/platform-browser": "22.2.1",
     "@angular/compiler-cli": "22.2.1",
     "@angular/animations": "22.2.1",
-    "tar": "7.5.22",
+    "tar": "8.0.0",
     "js-yaml": "4.3.2",
     "hono": "^4.13.8",
     "postcss": "8.5.28",
